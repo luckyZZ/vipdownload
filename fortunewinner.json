@@ -1,6 +1,7 @@
 {
 	"name": "W1",
 	"ip": "54.254.39.113",
+	"ips":["3.0.141.226"],
 	"eventip": "back.casino6677.com",
 	"cdn":"https://dxtw9zxcwnxc0.cloudfront.net",
 	"cdns":["https://d1ww1950m3iblb.cloudfront.net","https://backdownload.s3.ap-southeast-1.amazonaws.com/pkg"],
