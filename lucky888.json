@@ -1,6 +1,6 @@
 {
 	"name": "S3",
-	"ip": "13.228.143.8",
+	"ip": "18.143.251.12",
 	"eventip": "back.game7776.com",
 	"cdn":"https://d3b7fcs2mhffmt.cloudfront.net",
 	"cdns":["https://d2rlva039bhbuv.cloudfront.net","https://backdownload.s3.ap-southeast-1.amazonaws.com/pkg"],
